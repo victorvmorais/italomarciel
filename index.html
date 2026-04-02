@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ítalo Marciel — Jornalista & Assessor de Comunicação Política</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Ítalo Marciel — Jornalista com 13 anos de experiência em comunicação política. Produção de conteúdo, posicionamento digital e assessoria para mandatos e campanhas em Fortaleza." />
+  <meta name="keywords" content="comunicação política, assessoria política, jornalista Fortaleza, produção de conteúdo político, Ítalo Marciel" />
+  <meta name="author" content="Ítalo Marciel" />
+  <meta property="og:title" content="Ítalo Marciel — Comunicação Política" />
+  <meta property="og:description" content="Jornalista e assessor de comunicação política com 13 anos de experiência em mandatos e campanhas." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#C9A84C',
+            'gold-light': '#E8C96A',
+            'gold-dark': '#A07830',
+            'cream': '#F9F6F0',
+            'ink': '#1A1A1A',
+            'ink-soft': '#3A3530',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['"DM Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-cream font-body text-ink overflow-x-hidden">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="#hero" class="font-display text-xl font-bold tracking-wide text-ink scroll-link">
+        Ítalo <span class="text-gold">Marciel</span>
+      </a>
+      <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2">
+        <span class="menu-bar block w-6 h-0.5 bg-ink transition-all duration-300"></span>
+        <span class="menu-bar block w-6 h-0.5 bg-ink transition-all duration-300"></span>
+        <span class="menu-bar block w-4 h-0.5 bg-ink transition-all duration-300"></span>
+      </button>
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wider uppercase">
+        <li><a href="#sobre" class="nav-link scroll-link">Sobre</a></li>
+        <li><a href="#servicos" class="nav-link scroll-link">Serviços</a></li>
+        <li><a href="#projetos" class="nav-link scroll-link">Projetos</a></li>
+        <li><a href="#galeria" class="nav-link scroll-link">Galeria</a></li>
+        <li><a href="#contato" class="cta-btn scroll-link">Contato</a></li>
+      </ul>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-gold/20">
+      <ul class="flex flex-col py-4 px-6 gap-4 text-sm font-medium tracking-wider uppercase">
+        <li><a href="#sobre" class="nav-link scroll-link block py-2">Sobre</a></li>
+        <li><a href="#servicos" class="nav-link scroll-link block py-2">Serviços</a></li>
+        <li><a href="#projetos" class="nav-link scroll-link block py-2">Projetos</a></li>
+        <li><a href="#galeria" class="nav-link scroll-link block py-2">Galeria</a></li>
+        <li><a href="#contato" class="nav-link scroll-link block py-2">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="min-h-screen relative flex items-center overflow-hidden">
+    <div class="hero-bg absolute inset-0"></div>
+    <div class="noise-overlay absolute inset-0 opacity-30 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 w-full pt-24 pb-16 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+        <!-- Texto -->
+        <div class="hero-text">
+          <p class="overline-text mb-4" data-aos="fade-up" data-aos-delay="100">Comunicação Política</p>
+          <h1 class="font-display text-6xl md:text-7xl xl:text-8xl font-black leading-none mb-2" data-aos="fade-up" data-aos-delay="200">
+            Portfólio
+          </h1>
+          <h2 class="font-display text-4xl md:text-5xl xl:text-6xl font-light italic text-gold mb-8 leading-tight" data-aos="fade-up" data-aos-delay="300">
+            Político
+          </h2>
+          <div class="gold-divider mb-8" data-aos="fade-up" data-aos-delay="350"></div>
+          <div data-aos="fade-up" data-aos-delay="400">
+            <p class="text-3xl md:text-4xl font-display font-bold tracking-wide uppercase mb-1">Ítalo Marciel</p>
+            <p class="text-sm tracking-[0.3em] uppercase text-gold font-medium">Jornalista</p>
+          </div>
+          <div class="flex flex-wrap gap-4 mt-10" data-aos="fade-up" data-aos-delay="500">
+            <a href="#projetos" class="btn-primary scroll-link">Ver Portfólio</a>
+            <a href="#contato" class="btn-secondary scroll-link">Entrar em contato</a>
+          </div>
+
+          <!-- Estatísticas -->
+          <div class="flex gap-10 mt-14" data-aos="fade-up" data-aos-delay="600">
+            <div>
+              <p class="font-display text-4xl font-bold text-gold">13</p>
+              <p class="text-xs uppercase tracking-widest text-ink-soft mt-1">Anos de experiência</p>
+            </div>
+            <div class="w-px bg-gold/30"></div>
+            <div>
+              <p class="font-display text-4xl font-bold text-gold">+50</p>
+              <p class="text-xs uppercase tracking-widest text-ink-soft mt-1">Projetos realizados</p>
+            </div>
+            <div class="w-px bg-gold/30"></div>
+            <div>
+              <p class="font-display text-4xl font-bold text-gold">CE</p>
+              <p class="text-xs uppercase tracking-widest text-ink-soft mt-1">Fortaleza</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Foto -->
+        <div class="relative flex justify-center lg:justify-end" data-aos="fade-left" data-aos-delay="300">
+          <div class="photo-frame-wrapper">
+            <div class="photo-corner photo-corner-tl"></div>
+            <div class="photo-corner photo-corner-tr"></div>
+            <div class="photo-corner photo-corner-bl"></div>
+            <div class="photo-corner photo-corner-br"></div>
+            <div class="photo-bg-accent"></div>
+            <div class="photo-frame">
+              <div class="photo-placeholder">
+                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-32 opacity-30">
+                  <circle cx="100" cy="75" r="40" fill="#C9A84C"/>
+                  <path d="M30 180 Q30 130 100 130 Q170 130 170 180" fill="#C9A84C"/>
+                </svg>
+                <p class="text-gold/50 text-sm mt-4 font-display italic">Foto profissional</p>
+              </div>
+            </div>
+            <div class="photo-label">
+              <span class="text-xs tracking-[0.25em] uppercase">Jornalista</span>
+              <span class="text-gold font-display font-bold">& Assessor Político</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section id="sobre" class="py-28 relative overflow-hidden">
+    <div class="section-line-accent"></div>
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+
+        <!-- Imagem -->
+        <div class="relative" data-aos="fade-right">
+          <div class="sobre-img-frame">
+            <div class="sobre-img-placeholder">
+              <svg viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-28 opacity-20">
+                <rect x="40" y="20" width="220" height="160" rx="4" fill="#C9A84C"/>
+                <circle cx="150" cy="100" r="30" fill="#1A1A1A"/>
+                <path d="M80 200 L220 200 L240 380 L60 380Z" fill="#C9A84C" opacity="0.4"/>
+                <rect x="60" y="240" width="180" height="10" rx="5" fill="#1A1A1A" opacity="0.3"/>
+                <rect x="80" y="260" width="140" height="8" rx="4" fill="#1A1A1A" opacity="0.3"/>
+                <rect x="90" y="280" width="120" height="8" rx="4" fill="#1A1A1A" opacity="0.3"/>
+              </svg>
+              <p class="text-gold/40 text-sm font-display italic mt-4">Ambiente político</p>
+            </div>
+          </div>
+          <div class="sobre-badge" data-aos="zoom-in" data-aos-delay="300">
+            <p class="font-display font-bold text-3xl text-gold">13</p>
+            <p class="text-xs uppercase tracking-wider text-ink-soft leading-tight">anos de<br>experiência</p>
+          </div>
+        </div>
+
+        <!-- Texto -->
+        <div data-aos="fade-left" data-aos-delay="100">
+          <p class="overline-text mb-4">Sobre mim</p>
+          <h2 class="font-display text-5xl md:text-6xl font-bold leading-tight mb-6">
+            Política que <span class="italic text-gold">comunica</span>
+          </h2>
+          <div class="gold-divider mb-8"></div>
+          <p class="text-lg leading-relaxed text-ink-soft mb-6">
+            Sou jornalista com 13 anos de experiência em comunicação política, atuando em mandatos e campanhas em Fortaleza.
+          </p>
+          <p class="text-lg leading-relaxed text-ink-soft mb-10">
+            Trabalho com produção de conteúdo, posicionamento e presença digital, sempre com foco em traduzir a política para uma linguagem próxima e acessível.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="sobre-stat">
+              <span class="text-gold text-2xl mb-1">◆</span>
+              <p class="font-medium text-sm">Mandatos e campanhas</p>
+            </div>
+            <div class="sobre-stat">
+              <span class="text-gold text-2xl mb-1">◆</span>
+              <p class="font-medium text-sm">Presença digital estratégica</p>
+            </div>
+            <div class="sobre-stat">
+              <span class="text-gold text-2xl mb-1">◆</span>
+              <p class="font-medium text-sm">Comunicação de base</p>
+            </div>
+            <div class="sobre-stat">
+              <span class="text-gold text-2xl mb-1">◆</span>
+              <p class="font-medium text-sm">Relações com a imprensa</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVIÇOS ===================== -->
+  <section id="servicos" class="py-28 bg-ink relative overflow-hidden">
+    <div class="services-bg-pattern absolute inset-0 opacity-5"></div>
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <p class="overline-text-light mb-4">Especialidades</p>
+        <h2 class="font-display text-5xl md:text-6xl font-bold text-cream">O que faço</h2>
+        <div class="gold-divider mx-auto mt-6"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-7 h-7">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />
+            </svg>
+          </div>
+          <h3 class="service-title">Produção de conteúdo para redes sociais</h3>
+          <p class="service-desc">Feed, stories e reels com estratégia narrativa e identidade visual coerente para mandatos e campanhas.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="180">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-7 h-7">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z" />
+            </svg>
+          </div>
+          <h3 class="service-title">Cobertura de agenda e storytelling</h3>
+          <p class="service-desc">Cobertura jornalística de agendas políticas com narrativa humana e envolvente, aproximando o mandato da base.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="260">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-7 h-7">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+            </svg>
+          </div>
+          <h3 class="service-title">Redação institucional</h3>
+          <p class="service-desc">Discursos, releases e notas com linguagem adequada ao contexto político e institucional de cada demanda.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-7 h-7">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5l4.72-4.72a.75.75 0 011.28.53v11.38a.75.75 0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 002.25-2.25v-9a2.25 2.25 0 00-2.25-2.25h-9A2.25 2.25 0 002.25 7.5v9a2.25 2.25 0 002.25 2.25z" />
+            </svg>
+          </div>
+          <h3 class="service-title">Edição de vídeo (mobile)</h3>
+          <p class="service-desc">Produção e edição de vídeos otimizados para redes sociais, com foco em engajamento e narrativa visual.</p>
+        </div>
+
+        <div class="service-card service-card-featured" data-aos="fade-up" data-aos-delay="180">
+          <div class="service-icon service-icon-featured">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-7 h-7">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+            </svg>
+          </div>
+          <h3 class="service-title text-gold">Comunicação de base</h3>
+          <p class="service-desc text-cream/70">Estratégias de território e comunidade para fortalecer a relação entre o mandato e os eleitores locais.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="260">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-7 h-7">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 01-2.25 2.25M16.5 7.5V18a2.25 2.25 0 002.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 002.25 2.25h13.5M6 7.5h3v3H6V7.5z" />
+            </svg>
+          </div>
+          <h3 class="service-title">Posicionamento de imagem pública</h3>
+          <p class="service-desc">Estratégia de comunicação integrada para construção e fortalecimento da imagem pública em diferentes canais.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJETOS ===================== -->
+  <section id="projetos" class="py-28 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <p class="overline-text mb-4">Trajetória</p>
+        <h2 class="font-display text-5xl md:text-6xl font-bold leading-tight">
+          Projetos <span class="italic text-gold">desenvolvidos</span>
+        </h2>
+        <div class="gold-divider mx-auto mt-6 mb-8"></div>
+        <p class="text-lg text-ink-soft max-w-2xl mx-auto leading-relaxed">
+          Ao longo da minha trajetória, desenvolvi projetos de comunicação voltados para mandatos e campanhas, sempre com foco em presença digital, conexão com a base e fortalecimento de imagem pública.
+        </p>
+      </div>
+
+      <!-- Case principal: Paulo Martins -->
+      <div class="case-card" data-aos="fade-up">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+          <!-- Info -->
+          <div class="case-info p-10 lg:p-14">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="case-badge">Mandato</div>
+              <div class="case-badge-alt">Câmara Municipal</div>
+            </div>
+            <h3 class="font-display text-4xl md:text-5xl font-bold mb-2">Vereador</h3>
+            <h4 class="font-display text-3xl md:text-4xl font-light italic text-gold mb-8">Paulo Martins</h4>
+
+            <div class="space-y-5">
+              <div class="case-item">
+                <div class="case-dot"></div>
+                <p>Produção diária de conteúdo (feed, stories, reels)</p>
+              </div>
+              <div class="case-item">
+                <div class="case-dot"></div>
+                <p>Cobertura de agendas externas e comunitárias</p>
+              </div>
+              <div class="case-item">
+                <div class="case-dot"></div>
+                <p>Engajamento com base local</p>
+              </div>
+              <div class="case-item">
+                <div class="case-dot"></div>
+                <p>Relacionamento com a imprensa</p>
+              </div>
+            </div>
+
+            <div class="mt-10 pt-8 border-t border-gold/20 flex gap-8">
+              <div>
+                <p class="font-display text-2xl font-bold text-gold">12</p>
+                <p class="text-xs uppercase tracking-wider text-ink-soft">meses de projeto</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl font-bold text-gold">3x</p>
+                <p class="text-xs uppercase tracking-wider text-ink-soft">crescimento digital</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Galeria do case -->
+          <div class="case-gallery-grid p-6 lg:p-8">
+            <div class="case-gallery-inner">
+              <div class="case-gallery-item" onclick="openLightbox(0)">
+                <div class="gallery-thumb">
+                  <div class="gallery-placeholder">
+                    <svg viewBox="0 0 60 60" fill="none" class="w-10 opacity-30"><rect width="60" height="60" rx="4" fill="#C9A84C"/><circle cx="30" cy="22" r="10" fill="#fff"/><path d="M10 52 Q10 40 30 40 Q50 40 50 52" fill="#fff"/></svg>
+                    <span class="text-xs text-gold/60 mt-2">Plenário</span>
+                  </div>
+                  <div class="gallery-overlay"><span>+</span></div>
+                </div>
+              </div>
+              <div class="case-gallery-item" onclick="openLightbox(1)">
+                <div class="gallery-thumb">
+                  <div class="gallery-placeholder">
+                    <svg viewBox="0 0 60 60" fill="none" class="w-10 opacity-30"><rect width="60" height="60" rx="4" fill="#A07830"/><path d="M10 20 L30 10 L50 20 L50 50 L10 50Z" fill="#fff" opacity="0.5"/></svg>
+                    <span class="text-xs text-gold/60 mt-2">Entrevista</span>
+                  </div>
+                  <div class="gallery-overlay"><span>+</span></div>
+                </div>
+              </div>
+              <div class="case-gallery-item" onclick="openLightbox(2)">
+                <div class="gallery-thumb">
+                  <div class="gallery-placeholder">
+                    <svg viewBox="0 0 60 60" fill="none" class="w-10 opacity-30"><rect width="60" height="60" rx="4" fill="#C9A84C"/><circle cx="20" cy="30" r="8" fill="#fff" opacity="0.5"/><circle cx="40" cy="30" r="8" fill="#fff" opacity="0.5"/></svg>
+                    <span class="text-xs text-gold/60 mt-2">Bastidores</span>
+                  </div>
+                  <div class="gallery-overlay"><span>+</span></div>
+                </div>
+              </div>
+              <div class="case-gallery-item" onclick="openLightbox(3)">
+                <div class="gallery-thumb">
+                  <div class="gallery-placeholder">
+                    <svg viewBox="0 0 60 60" fill="none" class="w-10 opacity-30"><rect width="60" height="60" rx="4" fill="#6B5020"/><rect x="15" y="20" width="30" height="20" rx="2" fill="#fff" opacity="0.4"/><rect x="25" y="43" width="10" height="6" fill="#fff" opacity="0.4"/></svg>
+                    <span class="text-xs text-gold/60 mt-2">Produção</span>
+                  </div>
+                  <div class="gallery-overlay"><span>+</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERIA ===================== -->
+  <section id="galeria" class="py-28 bg-cream relative overflow-hidden">
+    <div class="section-line-accent right-0 left-auto"></div>
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+        <div data-aos="fade-right">
+          <p class="overline-text mb-4">Trabalho em imagens</p>
+          <h2 class="font-display text-5xl md:text-6xl font-bold leading-tight">
+            Galeria de <span class="italic text-gold">trabalho</span>
+          </h2>
+        </div>
+        <p class="text-ink-soft max-w-xs leading-relaxed text-sm" data-aos="fade-left">
+          Coberturas, bastidores, entrevistas e momentos que marcam a narrativa política em Fortaleza.
+        </p>
+      </div>
+
+      <!-- Masonry grid -->
+      <div class="masonry-gallery">
+        <div class="masonry-item masonry-tall" onclick="openLightbox(0)" data-aos="fade-up" data-aos-delay="50">
+          <div class="masonry-placeholder">
+            <svg viewBox="0 0 80 120" fill="none" class="w-16 opacity-20"><rect width="80" height="120" rx="4" fill="#C9A84C"/><circle cx="40" cy="45" r="18" fill="#fff"/><path d="M10 110 Q10 85 40 85 Q70 85 70 110" fill="#fff"/></svg>
+            <p class="text-gold/40 text-xs font-display italic mt-3">Evento político</p>
+          </div>
+          <div class="masonry-overlay">
+            <span class="masonry-plus">+</span>
+            <p class="masonry-caption">Cobertura de evento</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" onclick="openLightbox(1)" data-aos="fade-up" data-aos-delay="100">
+          <div class="masonry-placeholder">
+            <svg viewBox="0 0 80 80" fill="none" class="w-14 opacity-20"><rect width="80" height="80" rx="4" fill="#A07830"/><path d="M15 30 L40 15 L65 30 L65 65 L15 65Z" fill="#fff" opacity="0.5"/></svg>
+            <p class="text-gold/40 text-xs font-display italic mt-3">Câmara Municipal</p>
+          </div>
+          <div class="masonry-overlay">
+            <span class="masonry-plus">+</span>
+            <p class="masonry-caption">Plenário</p>
+          </div>
+        </div>
+
+        <div class="masonry-item masonry-wide" onclick="openLightbox(2)" data-aos="fade-up" data-aos-delay="150">
+          <div class="masonry-placeholder">
+            <svg viewBox="0 0 120 80" fill="none" class="w-20 opacity-20"><rect width="120" height="80" rx="4" fill="#C9A84C"/><circle cx="30" cy="40" r="15" fill="#fff" opacity="0.4"/><circle cx="60" cy="40" r="15" fill="#fff" opacity="0.4"/><circle cx="90" cy="40" r="15" fill="#fff" opacity="0.4"/></svg>
+            <p class="text-gold/40 text-xs font-display italic mt-3">Bastidores</p>
+          </div>
+          <div class="masonry-overlay">
+            <span class="masonry-plus">+</span>
+            <p class="masonry-caption">Bastidores da comunicação</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" onclick="openLightbox(3)" data-aos="fade-up" data-aos-delay="200">
+          <div class="masonry-placeholder">
+            <svg viewBox="0 0 80 80" fill="none" class="w-14 opacity-20"><rect width="80" height="80" rx="4" fill="#6B5020"/><rect x="20" y="25" width="40" height="28" rx="2" fill="#fff" opacity="0.4"/><rect x="33" y="56" width="14" height="8" fill="#fff" opacity="0.4"/></svg>
+            <p class="text-gold/40 text-xs font-display italic mt-3">Entrevista</p>
+          </div>
+          <div class="masonry-overlay">
+            <span class="masonry-plus">+</span>
+            <p class="masonry-caption">Entrevista à imprensa</p>
+          </div>
+        </div>
+
+        <div class="masonry-item masonry-tall" onclick="openLightbox(4)" data-aos="fade-up" data-aos-delay="250">
+          <div class="masonry-placeholder">
+            <svg viewBox="0 0 80 120" fill="none" class="w-16 opacity-20"><rect width="80" height="120" rx="4" fill="#C9A84C"/><rect x="20" y="30" width="40" height="50" rx="4" fill="#fff" opacity="0.3"/><rect x="30" y="90" width="20" height="15" fill="#fff" opacity="0.3"/></svg>
+            <p class="text-gold/40 text-xs font-display italic mt-3">Conteúdo digital</p>
+          </div>
+          <div class="masonry-overlay">
+            <span class="masonry-plus">+</span>
+            <p class="masonry-caption">Produção de conteúdo</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" onclick="openLightbox(5)" data-aos="fade-up" data-aos-delay="300">
+          <div class="masonry-placeholder">
+            <svg viewBox="0 0 80 80" fill="none" class="w-14 opacity-20"><rect width="80" height="80" rx="4" fill="#A07830"/><path d="M15 60 Q40 20 65 60" stroke="#fff" stroke-width="4" fill="none" opacity="0.4"/></svg>
+            <p class="text-gold/40 text-xs font-display italic mt-3">Agenda externa</p>
+          </div>
+          <div class="masonry-overlay">
+            <span class="masonry-plus">+</span>
+            <p class="masonry-caption">Agenda comunitária</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section id="contato" class="py-32 bg-ink relative overflow-hidden">
+    <div class="contact-bg absolute inset-0"></div>
+    <div class="noise-overlay absolute inset-0 opacity-20 pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+      <p class="overline-text-light mb-6" data-aos="fade-up">Vamos trabalhar juntos</p>
+      <h2 class="font-display text-6xl md:text-7xl xl:text-8xl font-bold text-cream leading-none mb-4" data-aos="fade-up" data-aos-delay="100">
+        Vamos
+      </h2>
+      <h2 class="font-display text-6xl md:text-7xl xl:text-8xl font-light italic text-gold leading-none mb-10" data-aos="fade-up" data-aos-delay="180">
+        conversar?
+      </h2>
+      <div class="gold-divider mx-auto mb-10" data-aos="fade-up" data-aos-delay="200"></div>
+      <p class="text-cream/70 text-xl leading-relaxed max-w-2xl mx-auto mb-14" data-aos="fade-up" data-aos-delay="260">
+        Se você busca fortalecer sua comunicação política e ampliar sua presença digital, estou pronto para contribuir com estratégia, conteúdo e relacionamento com a imprensa.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-4" data-aos="fade-up" data-aos-delay="340">
+        <a href="https://wa.me/5585999999999" target="_blank" class="contact-btn contact-btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          WhatsApp
+        </a>
+        <a href="mailto:italo@exemplo.com" class="contact-btn contact-btn-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+          </svg>
+          E-mail
+        </a>
+        <a href="https://instagram.com/" target="_blank" class="contact-btn contact-btn-instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-ink border-t border-gold/10 py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <p class="font-display text-2xl font-bold text-cream">Ítalo <span class="text-gold">Marciel</span></p>
+          <p class="text-cream/40 text-sm mt-1">Jornalista e assessor de comunicação política.</p>
+        </div>
+        <div class="flex gap-6">
+          <a href="https://instagram.com/" target="_blank" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="mailto:italo@exemplo.com" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+          </a>
+          <a href="https://wa.me/5585999999999" target="_blank" class="footer-social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+        <p class="text-cream/30 text-sm">© 2026 Ítalo Marciel</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div id="lightbox" class="lightbox-overlay" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">×</button>
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <div id="lightbox-inner" class="lightbox-inner">
+        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-24 opacity-30">
+          <rect width="200" height="200" rx="8" fill="#C9A84C"/>
+          <circle cx="100" cy="80" r="35" fill="#fff"/>
+          <path d="M30 185 Q30 145 100 145 Q170 145 170 185" fill="#fff"/>
+        </svg>
+        <p class="text-gold/60 font-display italic mt-4 text-lg">Foto do portfólio</p>
+        <p class="text-white/30 text-sm mt-2">Substitua pelos arquivos reais no script.js</p>
+      </div>
+      <div class="lightbox-nav">
+        <button class="lightbox-prev" onclick="changeLightbox(-1)">&#8592;</button>
+        <button class="lightbox-next" onclick="changeLightbox(1)">&#8594;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
